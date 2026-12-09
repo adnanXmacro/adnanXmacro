@@ -27,6 +27,15 @@
 
 ## Open Source Contributions
 
+<div align="center">
+
+<img src="bookshelf.svg" alt="Bookshelf of open source projects" width="560" />
+
+</div>
+
+<details>
+<summary>Prefer plain text?</summary>
+
 - **Project Xpark** — Download handler (added), patched hotfix 772
 - **Perfect Cube Minecraft Launcher** — Backend development, store implementation
 - **Morph** — Patched email login for morphed reddit
@@ -35,20 +44,13 @@
 - **trecK** — Backend development
 - **Open Tube** — Developer and owner of ragedoll engine
 
-## Catch me with my pants down @:
+</details>
 
-<div align="center">
+## Catch me with my pants down <img src="snail.svg" alt="@" height="34" align="absmiddle" />:
 
-<a href="https://discord.com/" title="beingadnan"><img src="https://cdn.simpleicons.org/discord/5865F2" height="28" alt="Discord — beingadnan" /></a>
-&nbsp;&nbsp;
-<a href="https://www.facebook.com/h4xadnan"><img src="https://cdn.simpleicons.org/facebook/1877F2" height="28" alt="Facebook" /></a>
-&nbsp;&nbsp;
-<a href="https://www.reddit.com/user/chudGuru/"><img src="https://cdn.simpleicons.org/reddit/FF4500" height="28" alt="Reddit" /></a>
-&nbsp;&nbsp;
-<a href="https://youtube.com/@theadnanverse"><img src="https://cdn.simpleicons.org/youtube/FF0000" height="28" alt="YouTube" /></a>
-&nbsp; I promise I'll upload D2 Problem solving videos soon 🙏
+<p align="center">
+<a href="https://discord.com/" title="beingadnan"><img src="https://cdn.simpleicons.org/discord/5865F2" width="28" height="28" alt="Discord — beingadnan" /></a>&emsp;<a href="https://www.facebook.com/h4xadnan"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="28" height="28" alt="Facebook" /></a>&emsp;<a href="https://www.reddit.com/user/chudGuru/"><img src="https://cdn.simpleicons.org/reddit/FF4500" width="28" height="28" alt="Reddit" /></a>&emsp;<a href="https://youtube.com/@theadnanverse"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="28" height="28" alt="YouTube" /></a><br/>
+<a href="https://youtube.com/@theadnanverse"><img src="youtube-bubble.svg" width="360" alt="I promise I'll upload D2 Problem solving videos soon 🙏" /></a>
+</p>
 
-<br/>
-<sub>Discord: beingadnan</sub>
-
-</div>
+<p align="center"><sub>Discord: beingadnan</sub></p>
